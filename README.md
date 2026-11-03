@@ -13,6 +13,8 @@ Software engineer shipping a live AI SaaS product end to end — backend, AI pip
 ### 💼 Work
 
 - [MarinaChain ↗](https://www.marinachain.io/) [Singapore–South Korea] **(Mar 25–Present)** — Software Engineer
+- Contracts
+  - [TunasTech ↗](https://tunastech.com/) **(Aug 25–Feb 26)** — Full Stack AI Engineer
 - Internships
   - [Jaswita Jabar ↗](https://jaswitajabar.co.id/) **(Sep 24–Dec 24)** — Software Engineer
   - [Eresto ↗](https://eresto.id/) **(Jun 24–Aug 24)** — Software Engineer
