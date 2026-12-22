@@ -1,6 +1,6 @@
 # 👋 Hey, Frendy here
 
-Software engineer shipping a live AI SaaS product end to end — backend, AI pipelines, and the infrastructure under both. I play CTFs, mostly forensics, and that habit leaks into everything I build: I tend to find the hole before I ship the feature.
+I'm a software engineer working across backend, frontend, and infrastructure, with production experience building LLM-powered systems. I play CTFs, mostly forensics, and that habit leaks into everything I build: I tend to find the hole before I ship the feature.
 
 <p align="left">
   <img src="https://img.shields.io/badge/Software%20Engineer-MarinaChain-0070f3?style=flat-square&logo=icloud&logoColor=white" alt="Role" />
@@ -14,7 +14,7 @@ Software engineer shipping a live AI SaaS product end to end — backend, AI pip
 
 - [MarinaChain ↗](https://www.marinachain.io/) [Singapore–South Korea] **(Mar 25–Present)** — Software Engineer
 - Contracts
-  - [TunasTech ↗](https://tunastech.com/) **(Aug 25–Feb 26)** — Full Stack AI Engineer
+  - [TunasTech ↗](https://tunastech.com/) **(Jan 25–Mar 25)** — Full Stack AI Engineer
 - Internships
   - [Jaswita Jabar ↗](https://jaswitajabar.co.id/) **(Sep 24–Dec 24)** — Software Engineer
   - [Eresto ↗](https://eresto.id/) **(Jun 24–Aug 24)** — Software Engineer
